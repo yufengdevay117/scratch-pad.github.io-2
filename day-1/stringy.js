@@ -13,25 +13,57 @@
  * work?
  */
 
+/*
+IOCE HERE
+I: takes in string
+O: return its length
+C: n/a
+E: n/a
+*/
+
 function length(string) {
   // YOUR CODE HERE //
   
+  // return its length
+  return string.length;
 }
 
 /**
  * Given an input String, return a new String forced to lowercase.
  */
 
+/*
+IOCE HERE
+I: takes in string
+O: returns a new string with all characters converted to lowercase
+C: n/a
+E: n/a
+*/
+
 function toLowerCase(string) {
   // YOUR CODE HERE //
+
+  // return characters to lowercase
+  return string.toLowerCase();
 }
 
 /**
  * Given an input String, return a new String forced to uppercase.
  */
 
+/*
+IOCE HERE
+I: takes in string
+O: returns a new string with all characters converted to uppercase
+C: n/a
+E: n/a
+*/
+
 function toUpperCase(string) {
   // YOUR CODE HERE //
+
+  // return characters to uppercase
+  return string.toUpperCase();
 }
 
 /**
@@ -44,8 +76,20 @@ function toUpperCase(string) {
  * TIP: Solve this problem using a combination of split and join.
  *
  */
+
+/*
+IOCE HERE
+I: takes in string
+O: return dash-case
+C: n/a
+E: n/a
+*/
+
 function toDashCase(string) {
   // YOUR CODE HERE //
+
+  // return string to dash-case
+ return string.toLowerCase().split(' ').join('-');
 }
 
 /**
@@ -62,8 +106,19 @@ function toDashCase(string) {
  *
  */
 
+/*
+IOCE HERE
+I: takes in string and a single character
+O: return true if the string begins with the character, false otherwise
+C: n/a
+E: n/a
+*/
+
 function beginsWith(string, char) {
   // YOUR CODE HERE //
+
+  // return if character is true, false if otherwise
+  return string[0].toLowerCase() === char.toLowerCase();
 }
 
 /**
@@ -78,8 +133,20 @@ function beginsWith(string, char) {
  * TIP: How can you use Array access to your advantage here? How can you
  *      ensure uppercase and lowercase can be compared equally?
  */
+
+/*
+IOCE HERE
+I: takes in string and a single character
+O: return true if the string ends with the character, false otherwise
+C: n/a
+E: n/a
+*/
+
 function endsWith(string, char) {
   // YOUR CODE HERE //
+
+  // return if character is true, false if otherwise
+  return
 }
 
 /**
