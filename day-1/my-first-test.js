@@ -16,8 +16,19 @@
  * Given an input value, print the value to the screen using console.log().
  */
 
+/*
+IOCE HERE
+I: given value
+O: print value to the screen using console.log()
+C: n/a
+E: n/a
+*/
+
 function print(value) {
   // YOUR CODE HERE //
+
+  // log the input value to the console
+  console.log(value);
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////

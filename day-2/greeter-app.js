@@ -29,8 +29,33 @@
  *      the exact case.
  */
 
+/*
+IOCE HERE
+I: Number (hour of the day, 0-24)
+O: Logs a String greeting to the console ('Good Morning!', 'Good Afternoon!', 'Good Evening!', or 'Good Night!')
+C: Must use if, else-if, and else; exact capitalization matters
+E: n/a
+*/
+
 function greeter(hour) {
   // YOUR CODE HERE
+   // if hour is less than or equal to 11
+   if(hour <= 11){
+    // log 'Good Morning!' to the console
+    console.log('Good Morning!');
+  // else if hour is less than or equal to 16
+   } else if ( hour <= 16){
+    // log 'Good Afternoon!' to the console
+    console.log('Good Afternoon!');
+  // else if hour is less than or equal to 21
+   } else if (hour <= 21){
+    // log 'Good Evening!' to the console
+    console.log('Good Evening!');
+  // else
+   } else {
+    // log 'Good Night!' to the console
+    console.log('Good Night!');
+   }
 }
 
 /*

@@ -10,6 +10,7 @@
  * Given an input Array, loop forward over the Array and print its values
  * using console.log().
  */
+
 function printArrayValues(array) {
   // YOUR CODE HERE //
 }
