@@ -19,8 +19,27 @@
  *  d. how do you concatenate Strings? What operator do we use?
  */
 
+/*
+IOCE HERE
+I: string
+O: string(reversed)
+C: n/a
+E: n/a
+*/
+
 function reverseString(input) {
   // YOUR CODE HERE //
+  
+  // create a variable to collect the reversed string
+  var reversed = '';
+
+  // loop backward through input
+  for (var i = input.length - 1; i >= 0; i--) {
+    reversed += input[i];
+  }
+
+  // return the reversed string
+  return reversed;
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////
