@@ -146,7 +146,7 @@ function endsWith(string, char) {
   // YOUR CODE HERE //
 
   // return if character is true, false if otherwise
-  return
+  return string[string.length - 1].toLowerCase() === char.toLowerCase();
 }
 
 /**
@@ -154,8 +154,19 @@ function endsWith(string, char) {
  *
  * TIP: What's the operator to concatenate two Strings?
  */
+
+/*
+IOCE HERE
+I: takes in two strings
+O: return the strings concatenated into one
+C: n/a
+E: n/a
+*/
+
 function concat(stringOne, stringTwo) {
   // YOUR CODE HERE //
+  // return concatenated strings into one
+  return stringOne + stringTwo;
 }
 
 /**
@@ -168,9 +179,20 @@ function concat(stringOne, stringTwo) {
  * TIP: This Function pulls out all the arguments passed to it and stores them
  *      in an Array called args.
  */
+
+/*
+IOCE HERE
+I: given any numbre of strings
+O: return all of them joined together
+C: n/a
+E: n/a
+*/
+
 function join(stringOne, stringTwo) {
   // YOUR CODE HERE //
   var args = Array.from(arguments);
+  // return all number  joined together
+  return args.join("");
 }
 
 /**
@@ -182,8 +204,26 @@ function join(stringOne, stringTwo) {
  *
  * TIP: What property of the String do we need to compare?
  */
+
+/*
+IOCE HERE
+I: given two strings
+O: return the longest of the two
+C: n/a
+E: n/a
+*/
+
 function longest(stringOne, stringTwo) {
   // YOUR CODE HERE //
+   // if the length of stringOne is greater than the length of stringTwo
+    // return stringOne
+  // otherwise
+    // return stringTwo
+    if (stringOne.length > stringTwo.length) {
+      return stringOne;
+    } else {
+      return stringTwo;
+    }
 }
 
 /**
@@ -193,8 +233,30 @@ function longest(stringOne, stringTwo) {
  *
  * TIP: How can we compare Strings? Is 'a' greater than or less than 'b'?
  */
+
+/*
+IOCE HERE
+I: two strings (str1, str2)
+O: int (1 if str1 is earlier alphabetically, -1 if str2 is earlier, 0 if equal)
+C: n/a
+E: n/a
+*/
+
 function sortAscending(stringOne, stringTwo) {
   // YOUR CODE HERE //
+   // if stringOne is less than stringTwo (comes earlier alphabetically)
+   if (stringOne < stringTwo) {
+    // return 1
+    return 1;
+  // else if stringTwo is less than stringOne (comes earlier alphabetically)
+  } else if (stringTwo < stringOne) {
+    // return -1
+    return -1;
+  // else (the strings are equal)
+  } else {
+    // return 0
+    return 0;
+  }
 }
 
 /**
@@ -204,8 +266,30 @@ function sortAscending(stringOne, stringTwo) {
  *
  * TIP: How can we compare Strings? Is 'a' greater than or less than 'b'?
  */
+
+/*
+IOCE HERE
+I: two strings (str1, str2)
+O: int (1 if str1 is earlier alphabetically, -1 if str2 is earlier, 0 if equal)
+C: n/a
+E: n/a
+*/
+
 function sortDescending(stringOne, stringTwo) {
   // YOUR CODE HERE //
+    // if stringOne is greater than stringTwo (comes later alphabetically)
+    if (stringOne > stringTwo) {
+      // return 1
+      return 1;
+    // else if stringTwo is greater than stringOne (comes later alphabetically)
+    } else if (stringTwo > stringOne) {
+      // return -1
+      return -1;
+    // else (the strings are equal)
+    } else {
+      // return 0
+      return 0;
+    }
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////
